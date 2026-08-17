@@ -1,0 +1,6 @@
+﻿data/raw/*.csv
+data/processed/*.csv
+outputs/customer360/*.csv
+outputs/ml/*.csv
+*.joblib
+*.pbix
