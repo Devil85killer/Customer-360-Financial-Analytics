@@ -12,7 +12,10 @@ The final solution uses Machine Learning and business rules to generate **credit
 
 ## 📊 Power BI Dashboard
 
-![Customer 360 Credit Risk Dashboard](images/customer360_dashboard.png)
+<p align="center">
+  <img src="images/customer360_dashboard.png" alt="Customer 360 Financial Analytics Dashboard" width="950">
+</p>
+
 
 ### Dashboard KPIs
 
